@@ -1,0 +1,7 @@
+**/bin/
+**/obj/
+.vs/
+data/raw/*
+data/processed/*
+artifacts/*
+!**/.gitkeep

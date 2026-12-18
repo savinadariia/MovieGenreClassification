@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieGenre.Trainer", "MovieGenre.Trainer\MovieGenre.Trainer.csproj", "{A56A1C49-5E35-4ACE-9BE0-F3C18E8D7881}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MovieGenre.Predictor", "MovieGenre.Predictor\MovieGenre.Predictor.csproj", "{70AF10DF-DCB3-4812-A3EB-69DE7C1330DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A56A1C49-5E35-4ACE-9BE0-F3C18E8D7881}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A56A1C49-5E35-4ACE-9BE0-F3C18E8D7881}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A56A1C49-5E35-4ACE-9BE0-F3C18E8D7881}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A56A1C49-5E35-4ACE-9BE0-F3C18E8D7881}.Release|Any CPU.Build.0 = Release|Any CPU
+		{70AF10DF-DCB3-4812-A3EB-69DE7C1330DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70AF10DF-DCB3-4812-A3EB-69DE7C1330DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70AF10DF-DCB3-4812-A3EB-69DE7C1330DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70AF10DF-DCB3-4812-A3EB-69DE7C1330DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
